@@ -20,8 +20,8 @@ You can do both SPAs and MPAs using it.
 - Activate DRF option creating cookiecutter-django project
 - Consider using [djoser](https://github.com/sunscrapers/djoser/) to handle authentication for you. I'm not sure if it works with `knox` tokens, but there are other `tokenauthentication` classes with multi-device support.
 - Think about Session vs Token authentication.
-- Use [drf-yasg](https://github.com/axnsan12/drf-yasg).
-- Use [django-filter](https://django-filter.readthedocs.io/en/stable/).
+- Consider using [drf-yasg](https://github.com/axnsan12/drf-yasg).
+- Consider using [django-filter](https://django-filter.readthedocs.io/en/stable/).
 - See [cookiecutter-drf](https://github.com/flexy/cookiecutter-drf).
 - Any frontend framework. While choosing it, think about SSR and why are you making a SPA and not an MPA. Maybe there's no need to build a SPA and it would be easier and more efficient to use old technologies, they're not bad. Read [rendering on the web](https://developers.google.com/web/updates/2019/02/rendering-on-the-web)
 - See https://www.youtube.com/watch?v=GiFpyyU6Odc
