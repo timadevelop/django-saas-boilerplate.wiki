@@ -5,7 +5,7 @@ You can do both SPAs and MPAs with that.
 Cookiecutter-django will provide you these [features](https://github.com/pydanny/cookiecutter-django#features)
 
 ## General case libs.
-- [dj-stripe](https://github.com/dj-stripe/dj-stripe) for payments. It's now available even in BG.
+- [dj-stripe](https://github.com/dj-stripe/dj-stripe) for payments. 
 
 ## In the case of MPA:
 - Use Tailwind, bulma, or bootstrap (but default bootstrap). If you want to replace bootstrap with something else take a look at `tailwind` branch of this repo.
