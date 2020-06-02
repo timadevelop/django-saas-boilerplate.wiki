@@ -1,4 +1,4 @@
-I think the best way to start a django project is to use `cookiecutter-django`.
+I think the best way to write a django project ASAP is to use [cookiecutter-django](https://github.com/pydanny/cookiecutter-django).
 
 Cookiecutter-django will provide you these [features](https://github.com/pydanny/cookiecutter-django#features)
 
