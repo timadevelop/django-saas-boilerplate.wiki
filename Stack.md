@@ -9,7 +9,11 @@ You can do both SPAs and MPAs using it.
 
 ## In the case of MPA:
 - Use Tailwind, bulma, or bootstrap (but default bootstrap). If you want to replace bootstrap with something else take a look at `tailwind` branch of this repo.
-- You may want to add react or vue components in django templates for interactive parts of your website. I think vue is a better fit because you can write templates right inside the django template. Maybe this will affect SSR. Vanilla JS may be enough for your project, think twice before using vue/react. And do not use angular for it. See https://www.reddit.com/r/programming/comments/d6qpwm/why_we_should_ditch_react/
+- You may want to add react or vue components in django templates for interactive parts of your website. I think vue is a better fit because you can write templates right inside the django template. Maybe this will affect SSR.
+   - Vanilla JS may be enough for your project, think twice before using vue/react.
+   - And do not use angular for it.
+   - Remember that `Netflix` ended up removing react and writing vanilla JS in some parts of their web application. 
+   - See https://www.reddit.com/r/programming/comments/d6qpwm/why_we_should_ditch_react/
 
 ## In case of SPA:
 - Activate DRF option creating cookiecutter-django project
