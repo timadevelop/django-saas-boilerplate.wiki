@@ -1,6 +1,6 @@
 I think the best way to write a django project **ASAP** is to use [cookiecutter-django](https://github.com/pydanny/cookiecutter-django).
 
-Cookiecutter-django configures all these [features](https://github.com/pydanny/cookiecutter-django#features) for you in a second.
+Cookiecutter-django configures all [these features](https://github.com/pydanny/cookiecutter-django#features) for you in a second.
 
 You can do both SPAs and MPAs using it.
 
@@ -26,4 +26,4 @@ You can do both SPAs and MPAs using it.
 - Any frontend framework. While choosing it, think about SSR and why are you making a SPA and not an MPA. Maybe there's no need to build a SPA and it would be easier and more efficient to use old technologies, they're not bad. Read [rendering on the web](https://developers.google.com/web/updates/2019/02/rendering-on-the-web)
 - See https://www.youtube.com/watch?v=GiFpyyU6Odc
 - See https://www.reddit.com/r/programming/comments/d6qpwm/why_we_should_ditch_react/
-- See https://github.com/angular/angular/issues/32855
+- See https://github.com/angular/angular/issues/32855, https://github.com/angular/preboot/issues/75 . Angular has a huge FOUC problem and it's still not fixed.
