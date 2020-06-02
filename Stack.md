@@ -1,8 +1,8 @@
 I think the best way to start a django project is to use `cookiecutter-django`.
 
-You can do both SPAs and MPAs with that.
-
 Cookiecutter-django will provide you these [features](https://github.com/pydanny/cookiecutter-django#features)
+
+You can do both SPAs and MPAs using it.
 
 ## General case libs.
 - [dj-stripe](https://github.com/dj-stripe/dj-stripe) for payments. 
