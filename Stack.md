@@ -14,10 +14,11 @@ You can do both SPAs and MPAs using it.
    - And do not use angular for it.
    - Remember that `Netflix` ended up removing react and writing vanilla JS in some parts of their web application. 
    - See https://www.reddit.com/r/programming/comments/d6qpwm/why_we_should_ditch_react/
+   - disable JS and go to `reddit.com`
 
 ## In case of SPA:
 - Activate DRF option creating cookiecutter-django project
-- Consider using [djoser](https://github.com/sunscrapers/djoser/) to handle authentication for you. I'm not sure if it works with `knox` tokens, but there are other `tokenauthentication` classes with multi device support.
+- Consider using [djoser](https://github.com/sunscrapers/djoser/) to handle authentication for you. I'm not sure if it works with `knox` tokens, but there are other `tokenauthentication` classes with multi-device support.
 - Think about Session vs Token authentication.
 - Use [drf-yasg](https://github.com/axnsan12/drf-yasg).
 - Use [django-filter](https://django-filter.readthedocs.io/en/stable/).
