@@ -19,4 +19,5 @@ You can do both SPAs and MPAs using it.
 - Use [django-filter](https://django-filter.readthedocs.io/en/stable/).
 - See [cookiecutter-drf](https://github.com/flexy/cookiecutter-drf).
 - Any frontend framework. While choosing it, think about SSR and why are you making a SPA and not an MPA. Maybe there's no need to build a SPA and it would be easier and more efficient to use old technologies, they're not bad. Read [rendering on the web](https://developers.google.com/web/updates/2019/02/rendering-on-the-web)
+- See https://www.youtube.com/watch?v=GiFpyyU6Odc
 - See https://github.com/angular/angular/issues/32855
