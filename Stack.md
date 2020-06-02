@@ -1,0 +1,21 @@
+I think the best way to start a django project is to use `cookiecutter-django`.
+
+You can do both SPAs and MPAs with that.
+
+Cookiecutter-django will provide you these [features](https://github.com/pydanny/cookiecutter-django#features)
+
+## General case libs.
+- [dj-stripe](https://github.com/dj-stripe/dj-stripe) for payments. It's now available even in BG.
+
+## In the case of MPA:
+- Use Tailwind, bulma, or bootstrap (but default bootstrap). If you want to replace bootstrap with something else take a look at `tailwind` branch of this repo.
+- You may want to add react or vue components in django templates for interactive parts of your website. I think vue is a better fit because you can write templates right inside the django template. I'm not sure though.
+
+## In case of SPA:
+- Activate DRF option creating cookiecutter-django project
+- Consider using [djoser](https://github.com/sunscrapers/djoser/) to handle authentication for you. I'm not sure if it works with `knox` tokens, but there are other `tokenauthentication` classes with multi device support.
+- Think about Session vs Token authentication.
+- Use [drf-yasg](https://github.com/axnsan12/drf-yasg).
+- Use [django-filter](https://django-filter.readthedocs.io/en/stable/).
+- See [cookiecutter-drf](https://github.com/flexy/cookiecutter-drf).
+- Any frontend framework.
